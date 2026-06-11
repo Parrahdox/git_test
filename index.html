@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sullivan Independent News | Local News for Sullivan, Bourbon &amp; Surrounding Communities</title>
+  <meta name="description" content="The Sullivan Independent News — your hometown weekly serving Sullivan, Bourbon and surrounding Missouri communities with local news, sports, school, church and community coverage.">
+  <meta property="og:site_name" content="Sullivan Independent News">
+  <meta property="og:title" content="Sullivan Independent News">
+  <meta property="og:description" content="Local news, sports and community coverage for Sullivan, Bourbon and surrounding Missouri communities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.mysullivannews.com/">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span data-today></span>
+      <span class="weather">Sullivan, MO · 78°F Partly Cloudy</span>
+      <div class="topbar-links">
+        <a href="subscribe.html">Subscribe</a>
+        <a href="subscribe.html#account" data-account-link>Sign In</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="wrap">
+      <div class="brand"><a href="index.html">Sullivan Independent News</a></div>
+      <div class="tagline">Your hometown weekly · Sullivan · Bourbon · Surrounding Communities</div>
+    </div>
+  </header>
+
+  <nav class="mainnav" aria-label="Main navigation">
+    <div class="wrap">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="section.html?cat=news" data-cat="news">News</a></li>
+        <li><a href="section.html?cat=sports" data-cat="sports">Sports</a></li>
+        <li><a href="section.html?cat=community" data-cat="community">Community</a></li>
+        <li><a href="section.html?cat=school" data-cat="school">School</a></li>
+        <li><a href="section.html?cat=church" data-cat="church">Church</a></li>
+        <li><a href="section.html?cat=obituaries" data-cat="obituaries">Obituaries</a></li>
+        <li><a href="subscribe.html" class="nav-cta">e-Edition</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="ticker">
+    <div class="wrap">
+      <span class="badge">Latest</span>
+      <span class="items" data-ticker></span>
+    </div>
+  </div>
+
+  <main id="main" class="wrap">
+    <div class="page">
+      <div>
+        <section class="hero" data-hero aria-label="Top stories"></section>
+
+        <!-- Single leaderboard between hero and feed; fixed height, no layout shift -->
+        <div class="ad-slot ad-leaderboard" role="complementary" aria-label="Advertisement">
+          <div class="ad-demo">
+            <strong>Sullivan Ford · Summer Sales Event</strong>
+            Hometown deals from a dealer you know — Hwy 185, Sullivan
+          </div>
+        </div>
+
+        <section aria-label="Latest news">
+          <div class="section-head">
+            <h2>Latest News</h2>
+            <a class="more" href="section.html?cat=news">More news →</a>
+          </div>
+          <div class="story-grid" data-latest></div>
+        </section>
+
+        <section aria-label="Eagles sports">
+          <div class="section-head">
+            <h2>Eagles Sports</h2>
+            <a class="more" href="section.html?cat=sports">More sports →</a>
+          </div>
+          <div class="story-grid" data-sports></div>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <div class="widget eedition">
+          <h4>This Week's e-Edition</h4>
+          <p>The full paper, exactly as printed — on your phone, tablet or computer. Included with every subscription.</p>
+          <a class="btn" href="subscribe.html">Read Now</a>
+        </div>
+
+        <div class="widget">
+          <h4>Most Read This Week</h4>
+          <ul class="mini-list" data-mostread></ul>
+        </div>
+
+        <div class="ad-slot ad-rect" role="complementary" aria-label="Advertisement">
+          <div class="ad-demo">
+            <strong>Meramec Farm &amp; Feed</strong>
+            Everything for the farm, garden &amp; home — open 7 days
+          </div>
+        </div>
+
+        <div class="widget">
+          <h4>The Weekly Brief</h4>
+          <form class="newsletter">
+            <p style="font-size:14px;color:var(--ink-soft);margin:0 0 12px">Top local stories in your inbox every Thursday morning. Free.</p>
+            <input type="email" placeholder="you@example.com" required aria-label="Email address">
+            <button class="btn" type="submit">Sign Me Up</button>
+            <p class="fine">No spam, ever. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <h5>Sullivan Independent News</h5>
+        <p>A weekly publication proudly serving Sullivan, Bourbon and the surrounding communities — current news, local sports, society pages, school and church news, obituaries and classifieds.</p>
+        <p>411 Scottsdale Dr, Sullivan, MO 63080<br>
+           573-468-6511 · <a href="mailto:general@sullivannews.net">general@sullivannews.net</a></p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/SullivanIndependent" aria-label="Facebook" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M22 12.07C22 6.5 17.52 2 12 2S2 6.5 2 12.07c0 5.02 3.66 9.19 8.44 9.93v-7.03H7.9v-2.9h2.54V9.85c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.9h-2.33V22c4.78-.74 8.44-4.91 8.44-9.93Z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@SullivanIndependentNews" aria-label="YouTube" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.12-2.12C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.53A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.12 2.12c1.88.53 9.38.53 9.38.53s7.5 0 9.38-.53a3 3 0 0 0 2.12-2.12A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h6>Sections</h6>
+        <ul>
+          <li><a href="section.html?cat=news">News</a></li>
+          <li><a href="section.html?cat=sports">Sports</a></li>
+          <li><a href="section.html?cat=community">Community</a></li>
+          <li><a href="section.html?cat=school">School</a></li>
+          <li><a href="section.html?cat=church">Church</a></li>
+          <li><a href="section.html?cat=obituaries">Obituaries</a></li>
+        </ul>
+      </div>
+      <div>
+        <h6>Services</h6>
+        <ul>
+          <li><a href="subscribe.html">Subscribe</a></li>
+          <li><a href="subscribe.html">e-Edition</a></li>
+          <li><a href="mailto:general@sullivannews.net">Place a Classified</a></li>
+          <li><a href="mailto:general@sullivannews.net">Advertise With Us</a></li>
+          <li><a href="mailto:general@sullivannews.net">Submit News</a></li>
+          <li><a href="mailto:general@sullivannews.net">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">© 2026 Sullivan Independent News · All rights reserved · Redesign prototype — placeholder content adapted from mysullivannews.com</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
